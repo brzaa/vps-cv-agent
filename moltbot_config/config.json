@@ -1,0 +1,21 @@
+{
+  "skills": [
+    {
+      "name": "CVAutomation",
+      "description": "Orchestrates CV tailoring and job application via WhatsApp approval.",
+      "commands": {
+        "apply": "python src/automation/apply_job.py {{job_url}}"
+      }
+    }
+  ],
+  "gateways": [
+    {
+      "type": "whatsapp",
+      "enabled": true,
+      "config": {
+        "approval_required": true,
+        "notify_on_found": true
+      }
+    }
+  ]
+}
